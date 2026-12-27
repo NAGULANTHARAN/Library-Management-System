@@ -143,7 +143,7 @@ All routes are mounted in `server.js` under `/api`:
 
 | Prefix | Purpose |
 | :--- | :--- |
-| `/api/health` | Service & MongoDB connection health check |
+| `/health`, `/api/health` | Service, uptime, & MongoDB connection health check (`GET` / `HEAD`) |
 | `/api/auth` | Registration, login, logout, token refresh, profile (`me`), password reset/change |
 | `/api/books` | Catalog listing, search, categories, languages, reading, downloads, progress, & admin imports |
 | `/api/admin/books` | Admin bulk import, sync triggers, import job status/history, statistics, & verification |

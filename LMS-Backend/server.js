@@ -9,9 +9,13 @@ dotenv.config();
 
 const connectDB = require('./config/db');
 const errorHandler = require('./middleware/errorHandler');
+const healthRoutes = require('./routes/healthRoutes');
 const { startSyncScheduler, stopSyncScheduler } = require('./modules/books/jobs/syncScheduler');
 
 const app = express();
+
+// Trust Render / reverse-proxy headers (X-Forwarded-For) for accurate rate limiting
+app.set('trust proxy', 1);
 
 // Security Middleware
 app.use(helmet({
@@ -50,6 +54,13 @@ const corsOptions = {
 app.use(cors(corsOptions));
 app.options('*', cors(corsOptions));
 
+// Health check & root endpoints (mounted before rate limiter for cron/uptime monitors)
+app.use('/health', healthRoutes);
+app.use('/api/health', healthRoutes);
+app.get('/', (req, res) => {
+  res.status(200).json(healthRoutes.getHealthPayload());
+});
+
 // Rate Limiting
 const limiter = rateLimit({
   windowMs: 15 * 60 * 1000,
@@ -67,17 +78,6 @@ app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
 // Static folder for file uploads
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
-
-// Health check route
-app.get('/api/health', (req, res) => {
-  const mongoose = require('mongoose');
-  res.json({
-    status: 'OK',
-    service: 'Library Management System REST API',
-    database: mongoose.connection.readyState === 1 ? 'Connected' : 'Disconnected',
-    time: new Date().toISOString()
-  });
-});
 
 // Mount Routes
 app.use('/api/auth', require('./routes/authRoutes'));
