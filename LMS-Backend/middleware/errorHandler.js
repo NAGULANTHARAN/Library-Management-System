@@ -23,6 +23,16 @@ const errorHandler = (err, req, res, next) => {
     message = Object.values(err.errors).map(val => val.message).join(', ');
   }
 
+  // MongoDB / OpenSSL Network or TLS Errors
+  if (
+    err.name === 'MongoNetworkError' ||
+    err.name === 'MongoServerSelectionError' ||
+    /SSL routines|tlsv1 alert|ECONNREFUSED|ETIMEDOUT/i.test(message)
+  ) {
+    statusCode = 503;
+    message = 'Database connection is temporarily unavailable. Please try again shortly.';
+  }
+
   // JWT Errors
   if (err.name === 'JsonWebTokenError') {
     statusCode = 401;

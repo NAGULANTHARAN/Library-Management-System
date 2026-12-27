@@ -3,20 +3,29 @@ const mongoose = require("mongoose");
 
 const connectDB = async () => {
   try {
-    if (!process.env.MONGODB_URI) {
+    const uri = process.env.MONGODB_URI;
+    if (!uri) {
       throw new Error("MONGODB_URI is missing");
     }
 
     // Node's c-ares resolver can time out on SRV lookups with some local Windows DNS servers.
-    if (process.env.MONGODB_URI.startsWith("mongodb+srv://")) {
+    if (process.platform === "win32" && uri.startsWith("mongodb+srv://")) {
       dns.setServers(["8.8.8.8", "1.1.1.1"]);
     }
 
-    const connection = await mongoose.connect(process.env.MONGODB_URI, {
+    const usesAtlasTls = uri.startsWith("mongodb+srv://") || uri.includes(".mongodb.net");
+    const connection = await mongoose.connect(uri, {
       dbName: "library_management",
-      serverSelectionTimeoutMS: 10000,
+      serverSelectionTimeoutMS: 15000,
+      family: 4,
+      ...(usesAtlasTls ? { tls: true } : {}),
       autoIndex: true
     });
+
+    mongoose.connection.on("error", (err) => {
+      console.error("MongoDB Runtime Error:", err.message);
+    });
+
     console.log(`MongoDB Connected: ${connection.connection.host}`);
     return connection;
   } catch (error) {
