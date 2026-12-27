@@ -1,0 +1,110 @@
+const express = require('express');
+const cors = require('cors');
+const helmet = require('helmet');
+const rateLimit = require('express-rate-limit');
+const path = require('path');
+const dotenv = require('dotenv');
+
+dotenv.config();
+
+const connectDB = require('./config/db');
+const errorHandler = require('./middleware/errorHandler');
+const { startSyncScheduler, stopSyncScheduler } = require('./modules/books/jobs/syncScheduler');
+
+const app = express();
+
+// Security Middleware
+app.use(helmet({
+  crossOriginResourcePolicy: false,
+}));
+
+// CORS Configuration
+const clientUrl = process.env.CLIENT_URL || 'http://localhost:5173';
+app.use(cors({
+  origin: [clientUrl, 'http://localhost:5173', 'http://127.0.0.1:5173'],
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}));
+
+// Rate Limiting
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 1000,
+  message: {
+    success: false,
+    message: 'Too many requests from this IP address, please try again after 15 minutes'
+  }
+});
+app.use('/api', limiter);
+
+// Body parsers
+app.use(express.json({ limit: '10mb' }));
+app.use(express.urlencoded({ extended: true, limit: '10mb' }));
+
+// Static folder for file uploads
+app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
+
+// Health check route
+app.get('/api/health', (req, res) => {
+  const mongoose = require('mongoose');
+  res.json({
+    status: 'OK',
+    service: 'Library Management System REST API',
+    database: mongoose.connection.readyState === 1 ? 'Connected' : 'Disconnected',
+    time: new Date().toISOString()
+  });
+});
+
+// Mount Routes
+app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/books', require('./routes/bookRoutes'));
+app.use('/api/admin/books', require('./routes/adminBookRoutes'));
+app.use('/api/admin/users', require('./routes/adminUserRoutes'));
+app.use('/api/users', require('./routes/userRoutes'));
+app.use('/api/external-books', require('./routes/externalBookRoutes'));
+app.use('/api/categories', require('./routes/categoryRoutes'));
+app.use('/api/members', require('./routes/memberRoutes'));
+app.use('/api/wishlist', require('./routes/wishlistRoutes'));
+app.use('/api/notifications', require('./routes/notificationRoutes'));
+app.use('/api/settings', require('./routes/settingsRoutes'));
+app.use('/api/dashboard', require('./routes/dashboardRoutes'));
+app.use('/api/reports', require('./routes/reportRoutes'));
+
+// 404 Route Handler
+app.use((req, res, next) => {
+  res.status(404).json({
+    success: false,
+    message: `API Route ${req.originalUrl} not found`
+  });
+});
+
+// Centralized Error Handler
+app.use(errorHandler);
+
+const PORT = process.env.PORT || 5000;
+
+// Initialize Server & Database
+const startServer = async () => {
+  await connectDB();
+  startSyncScheduler();
+
+  const server = app.listen(PORT, () => {
+    console.log(`[LMS Backend Server] Running on http://localhost:${PORT} in ${process.env.NODE_ENV || 'development'} mode`);
+  });
+
+  const shutdown = async () => {
+    stopSyncScheduler();
+    server.close(async () => {
+      await connectDB.disconnectDB();
+      process.exit(0);
+    });
+  };
+
+  process.on('SIGINT', shutdown);
+  process.on('SIGTERM', shutdown);
+};
+
+startServer();
+
+module.exports = app;

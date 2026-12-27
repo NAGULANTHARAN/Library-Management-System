@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #F7F8F2;
+    --bg-surface: #FFFFFF;
+    --brand-primary: #143D30;
+    --brand-secondary: #257A63;
+    --brand-accent: #E5A93B;
+    --text-primary: #13261F;
+    --text-muted: #5E6E68;
+    --border-subtle: #E4EAE6;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .surface-card {
+    @apply bg-white rounded-3xl border border-[#E4EAE6] shadow-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-[#143D30] hover:bg-[#0D2B22] text-white text-xs font-semibold transition-all duration-200 shadow-sm hover:shadow-md active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-white hover:bg-[#F7F8F2] text-[#13261F] border border-[#E4EAE6] text-xs font-semibold transition-all duration-200 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-[#E5A93B] hover:bg-[#CF9327] text-[#13261F] text-xs font-bold transition-all duration-200 shadow-sm active:scale-[0.99] disabled:opacity-50;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-[#F7F8F2] border border-[#E4EAE6] rounded-2xl text-xs text-[#13261F] placeholder-[#8A9892] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#257A63]/30 focus:border-[#257A63] transition-all;
+  }
+
+  .table-shell {
+    @apply bg-white rounded-3xl border border-[#E4EAE6] shadow-soft overflow-hidden;
+  }
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F4F1;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4D1CB;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #257A63;
+}

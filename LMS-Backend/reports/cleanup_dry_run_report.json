@@ -1,0 +1,305 @@
+{
+  "generatedAt": "2026-12-27T04:22:20.179Z",
+  "mode": "EXECUTE_ARCHIVE_REFERENCED",
+  "database": "library_management",
+  "totalBooksBeforeCleanup": 568,
+  "totalToRemoveOrArchive": 115,
+  "totalRetainedEnglishStorytelling": 453,
+  "breakdownByReason": {
+    "tamilRemoved": 69,
+    "otherNonEnglishRemoved": 0,
+    "copyrightRemoved": 22,
+    "irrelevantOlderOrAcademicRemoved": 24,
+    "brokenUrlRemoved": 0,
+    "duplicatesRemoved": 0
+  },
+  "referencedRecordsRequiringConfirmation": [
+    {
+      "_id": "6b2ff3be95ad05f2d682a266",
+      "bookId": "LIB-BK-0544",
+      "title": "Kamba Ramayanam [Full text with commentary] - கம்ப ராமாயணம், மூலமும் உரையும் [முழுவதும்].",
+      "language": "ta",
+      "source": "internet_archive",
+      "removalCategory": "tamil",
+      "removalReason": "Tamil language book (excluded under English-only policy)",
+      "userReferences": [
+        {
+          "collection": "readingprogresses",
+          "docId": "6b30043e657b3ef13b6b92c7",
+          "userId": "6b2ff68a4d487613b5089cab"
+        }
+      ]
+    },
+    {
+      "_id": "6b2ff3bf95ad05f2d682a291",
+      "bookId": "LIB-BK-0548",
+      "title": "Tamil Quran",
+      "language": "ta",
+      "source": "internet_archive",
+      "removalCategory": "tamil",
+      "removalReason": "Tamil language book (excluded under English-only policy)",
+      "userReferences": [
+        {
+          "collection": "readingprogresses",
+          "docId": "6b3004e0657b3ef13b6b92fc",
+          "userId": "6b2ff68a4d487613b5089cab"
+        }
+      ]
+    },
+    {
+      "_id": "6b2ff3bf95ad05f2d682a2a7",
+      "bookId": "LIB-BK-0550",
+      "title": "thirumanthiram-first-thanthiram",
+      "language": "ta",
+      "source": "internet_archive",
+      "removalCategory": "tamil",
+      "removalReason": "Tamil language book (excluded under English-only policy)",
+      "userReferences": [
+        {
+          "collection": "readingprogresses",
+          "docId": "6b300604657b3ef13b6b9357",
+          "userId": "6b2ff68a4d487613b5089cab"
+        }
+      ]
+    },
+    {
+      "_id": "6b2ff3df95ad05f2d682a325",
+      "bookId": "LIB-BK-0562",
+      "title": "Diary Of A Wimpy Kid Book Series",
+      "language": "en",
+      "source": "internet_archive",
+      "removalCategory": "copyright_restricted",
+      "removalReason": "Blocked modern copyrighted title",
+      "userReferences": [
+        {
+          "collection": "wishlists",
+          "docId": "6b2ff7fc7352fea1c589886c",
+          "userId": "6b2ff68a4d487613b5089cab"
+        },
+        {
+          "collection": "readingprogresses",
+          "docId": "6b2ffaa2657b3ef13b6b5998",
+          "userId": "6b2ff68a4d487613b5089cab"
+        }
+      ]
+    },
+    {
+      "_id": "6b2ff3e095ad05f2d682a366",
+      "bookId": "LIB-BK-0568",
+      "title": "Story and Discourse: Narrative Structure in Fiction and Film",
+      "language": "en",
+      "source": "internet_archive",
+      "removalCategory": "copyright_restricted",
+      "removalReason": "Blocked modern copyrighted title",
+      "userReferences": [
+        {
+          "collection": "downloadevents",
+          "docId": "6b2ff45b42f9e92b69334cc6",
+          "userId": null
+        },
+        {
+          "collection": "downloadevents",
+          "docId": "6b2ff4bc6caf980bf32bcb9d",
+          "userId": null
+        }
+      ]
+    }
+  ],
+  "unreferencedRemovalCount": 110,
+  "sampleRetainedRecategorized": [
+    {
+      "bookId": "LIB-BK-0001",
+      "title": "Pride and Prejudice",
+      "oldCategory": "Romance",
+      "newCategory": "Classic Romantic Novels",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Philosophy & Meaning",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0002",
+      "title": "Sense and Sensibility",
+      "oldCategory": "Romance",
+      "newCategory": "Heartbreak & Breakup",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Heartbreak & Longing",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0003",
+      "title": "Emma",
+      "oldCategory": "Romance",
+      "newCategory": "Classic Romantic Novels",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Friendship & Loyalty",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0004",
+      "title": "Persuasion",
+      "oldCategory": "Romance",
+      "newCategory": "First Love",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Human Psychology",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0005",
+      "title": "Northanger Abbey",
+      "oldCategory": "Horror",
+      "newCategory": "Love & Romance",
+      "emotionalThemes": [
+        "Love & Devotion"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0006",
+      "title": "Mansfield Park",
+      "oldCategory": "Children's Stories",
+      "newCategory": "Classic Romantic Novels",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Philosophy & Meaning",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0007",
+      "title": "The Adventures of Sherlock Holmes",
+      "oldCategory": "Detective Stories",
+      "newCategory": "Meaningful Short Stories",
+      "emotionalThemes": [
+        "Friendship & Loyalty",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0008",
+      "title": "The Memoirs of Sherlock Holmes",
+      "oldCategory": "Detective Stories",
+      "newCategory": "Meaningful Short Stories",
+      "emotionalThemes": []
+    },
+    {
+      "bookId": "LIB-BK-0009",
+      "title": "The Return of Sherlock Holmes",
+      "oldCategory": "Detective Stories",
+      "newCategory": "Meaningful Short Stories",
+      "emotionalThemes": [
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0010",
+      "title": "A Study in Scarlet",
+      "oldCategory": "Detective Stories",
+      "newCategory": "Mystery & Thriller",
+      "emotionalThemes": [
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0011",
+      "title": "The Sign of the Four",
+      "oldCategory": "Detective Stories",
+      "newCategory": "Mystery & Thriller",
+      "emotionalThemes": [
+        "Friendship & Loyalty",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0012",
+      "title": "The Hound of the Baskervilles",
+      "oldCategory": "Detective Stories",
+      "newCategory": "Family & Relationships",
+      "emotionalThemes": [
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0013",
+      "title": "Kidnapped",
+      "oldCategory": "Children's Stories",
+      "newCategory": "Adventure Fiction",
+      "emotionalThemes": [
+        "Friendship & Loyalty",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0014",
+      "title": "Gulliver's Travels into Several Remote Nations of the World",
+      "oldCategory": "Fantasy",
+      "newCategory": "Adventure Fiction",
+      "emotionalThemes": []
+    },
+    {
+      "bookId": "LIB-BK-0015",
+      "title": "Alice's Adventures in Wonderland",
+      "oldCategory": "Fantasy",
+      "newCategory": "Adventure Fiction",
+      "emotionalThemes": []
+    },
+    {
+      "bookId": "LIB-BK-0016",
+      "title": "Through the Looking-Glass",
+      "oldCategory": "Fantasy",
+      "newCategory": "Adventure Fiction",
+      "emotionalThemes": [
+        "Love & Devotion"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0017",
+      "title": "The Wonderful Wizard of Oz",
+      "oldCategory": "Fantasy",
+      "newCategory": "Inspirational Fiction",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0018",
+      "title": "The Secret Garden",
+      "oldCategory": "Children's Stories",
+      "newCategory": "Healing & Hope",
+      "emotionalThemes": [
+        "Friendship & Loyalty",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0019",
+      "title": "A Little Princess Being the whole story of Sara Crewe now told for the first time",
+      "oldCategory": "Children's Stories",
+      "newCategory": "Coming-of-Age Stories",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Hope & Healing",
+        "Family & Bonds"
+      ]
+    },
+    {
+      "bookId": "LIB-BK-0020",
+      "title": "Little Women",
+      "oldCategory": "Children's Stories",
+      "newCategory": "Love & Romance",
+      "emotionalThemes": [
+        "Love & Devotion",
+        "Family & Bonds",
+        "Youth & Coming of Age"
+      ]
+    }
+  ],
+  "backupFilePath": "N:\\LMS-Me\\backend\\backups\\storytelling_cleanup_backup_2026-12-27T04-22-20-151Z.json"
+}
