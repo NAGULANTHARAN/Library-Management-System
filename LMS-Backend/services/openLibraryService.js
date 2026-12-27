@@ -29,7 +29,7 @@ const fetchWithRetry = async (url, params, maxRetries = 3) => {
       const response = await axios.get(url, {
         params,
         timeout: 12000,
-        headers: { 'User-Agent': 'AthenaeumLMS/2.0 (DualBookIntegration; contact: admin@library.com)' }
+        headers: { 'User-Agent': 'ReadsifyLMS/2.0 (DualBookIntegration; contact: admin@library.com)' }
       });
       return response.data;
     } catch (err) {

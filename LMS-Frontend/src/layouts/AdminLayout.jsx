@@ -18,7 +18,7 @@ import {
 import { useAuth } from '../context/AuthContext';
 import { NotificationDropdown } from '../components/layout/NotificationDropdown';
 import { ProfileDropdown } from '../components/layout/ProfileDropdown';
-import { ReadifyLogo } from '../components/common/BrandLogo';
+import { ReadsifyLogo } from '../components/common/BrandLogo';
 
 const ADMIN_GROUPS = [
   {
@@ -72,7 +72,7 @@ export const AdminLayout = () => {
               to="/admin/dashboard"
               className={`flex items-center min-w-0 ${collapsed ? 'mx-auto' : ''}`}
             >
-              <ReadifyLogo collapsed={collapsed} subtitle="Admin Console" darkSurface />
+              <ReadsifyLogo collapsed={collapsed} subtitle="Admin Console" darkSurface />
             </NavLink>
 
             <button

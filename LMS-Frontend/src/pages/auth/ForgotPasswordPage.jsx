@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BookOpen, Mail, ArrowRight, ArrowLeft } from 'lucide-react';
-import { ReadifyLogo } from '../../components/common/BrandLogo';
+import { ReadsifyLogo } from '../../components/common/BrandLogo';
 import { PageTransition } from '../../components/common/MotionPrimitives';
 import api from '../../services/api';
 import toast from 'react-hot-toast';
@@ -53,7 +53,9 @@ export const ForgotPasswordPage = () => {
     <PageTransition className="min-h-screen flex items-center justify-center p-6 bg-[#F7F8F2]">
       <div className="w-full max-w-md bg-white p-8 md:p-10 rounded-3xl shadow-elevated border border-[#E4EAE6]">
         <div className="mb-6">
-          <ReadifyLogo subtitle="Digital Library" />
+          <Link to="/" className="inline-block" aria-label="Back to Readsify home">
+            <ReadsifyLogo subtitle="Digital Library" />
+          </Link>
         </div>
 
         {step === 1 && (

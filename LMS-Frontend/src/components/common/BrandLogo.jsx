@@ -1,10 +1,10 @@
 import React from 'react';
 
 /**
- * Custom crisp SVG emblem for Readify Digital Library.
+ * Custom crisp SVG emblem for Readsify Digital Library.
  * Matches the forest-emerald (#143D30) and warm gold (#E5A93B) design system.
  */
-export const ReadifyMark = ({ className = 'w-9 h-9', variant = 'default' }) => {
+export const ReadsifyMark = ({ className = 'w-9 h-9', variant = 'default' }) => {
   const isLightChip = variant === 'gold-chip';
   return (
     <svg
@@ -40,7 +40,7 @@ export const ReadifyMark = ({ className = 'w-9 h-9', variant = 'default' }) => {
   );
 };
 
-export const ReadifyLogo = ({
+export const ReadsifyLogo = ({
   collapsed = false,
   subtitle = 'Digital Library',
   darkSurface = false,
@@ -51,7 +51,7 @@ export const ReadifyLogo = ({
 
   return (
     <div className={`flex items-center gap-2.5 min-w-0 ${collapsed ? 'mx-auto' : ''}`}>
-      <ReadifyMark
+      <ReadsifyMark
         className={`${markSize} flex-shrink-0 rounded-xl shadow-sm`}
         variant={darkSurface ? 'gold-chip' : 'default'}
       />
@@ -62,7 +62,7 @@ export const ReadifyLogo = ({
               darkSurface ? 'text-white' : 'text-[#143D30]'
             }`}
           >
-            Readify
+            Readsify
           </span>
           {subtitle && (
             <span
@@ -78,3 +78,8 @@ export const ReadifyLogo = ({
     </div>
   );
 };
+
+export const ReadsfyMark = ReadsifyMark;
+export const ReadsfyLogo = ReadsifyLogo;
+export const ReadifyMark = ReadsifyMark;
+export const ReadifyLogo = ReadsifyLogo;

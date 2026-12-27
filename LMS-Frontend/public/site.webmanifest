@@ -1,0 +1,16 @@
+{
+  "name": "Readsify — Digital Library & Storytelling Platform",
+  "short_name": "Readsify",
+  "description": "Discover English novels, meaningful stories and a beautiful digital reading experience with Readsify.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#143D30",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

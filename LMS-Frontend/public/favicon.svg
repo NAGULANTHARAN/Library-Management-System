@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="readifyBg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+    <linearGradient id="readsifyBg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#1E5A47" />
       <stop offset="100%" stop-color="#0F3328" />
     </linearGradient>
-    <linearGradient id="readifyGold" x1="16" y1="18" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+    <linearGradient id="readsifyGold" x1="16" y1="18" x2="48" y2="48" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F2C15A" />
       <stop offset="100%" stop-color="#D99B28" />
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#readifyBg)" />
+  <rect width="64" height="64" rx="16" fill="url(#readsifyBg)" />
   <rect x="2" y="2" width="60" height="60" rx="14" stroke="#E5A93B" stroke-opacity="0.28" stroke-width="1.5" />
-  <!-- Open Book Pages -->
   <path
     d="M15 21.5C15 19.567 16.567 18 18.5 18H26.5C29.538 18 32 20.462 32 23.5V46C30.1 44.3 27.6 43.4 24.8 43.4H17.5C16.119 43.4 15 42.281 15 40.9V21.5Z"
     fill="#F7F8F2"
@@ -20,11 +19,8 @@
     d="M49 21.5C49 19.567 47.433 18 45.5 18H37.5C34.462 18 32 20.462 32 23.5V46C33.9 44.3 36.4 43.4 39.2 43.4H46.5C47.881 43.4 49 42.281 49 40.9V21.5Z"
     fill="#EDEFE6"
   />
-  <!-- Center Spine Accent -->
   <path d="M32 23.5V46.5" stroke="#143D30" stroke-width="2" stroke-linecap="round" />
-  <!-- Gold Bookmark Ribbon -->
-  <path d="M38 18V33L41 30.2L44 33V18H38Z" fill="url(#readifyGold)" />
-  <!-- Stylized Story Lines -->
+  <path d="M38 18V33L41 30.2L44 33V18H38Z" fill="url(#readsifyGold)" />
   <path d="M19.5 25.5H27" stroke="#257A63" stroke-width="2" stroke-linecap="round" opacity="0.65" />
   <path d="M19.5 30.5H27" stroke="#257A63" stroke-width="2" stroke-linecap="round" opacity="0.45" />
   <path d="M19.5 35.5H25.5" stroke="#257A63" stroke-width="2" stroke-linecap="round" opacity="0.35" />

@@ -8,7 +8,7 @@ const DownloadEvent = require('../models/DownloadEvent');
 const { isApprovedProviderUrl } = require('../modules/books/services/book-validation.service');
 
 const SAFE_READ_ACCESS_TYPES = ['PUBLIC_DOMAIN', 'OPEN_LICENSE', 'AUTHORIZED_FREE'];
-const USER_AGENT = 'AthenaeumLMS/2.0 (OpenAccessDigitalLibrary; contact: admin@library.com)';
+const USER_AGENT = 'ReadsifyLMS/2.0 (OpenAccessDigitalLibrary; contact: admin@library.com)';
 
 const findBookFlexible = async (id) => {
   if (!id) return null;

@@ -10,7 +10,7 @@ const settingsSchema = new mongoose.Schema(
     },
     libraryName: {
       type: String,
-      default: 'Athenaeum Library System'
+      default: 'Readsify Digital Library'
     },
     borrowingPeriodDays: {
       type: Number,
@@ -34,7 +34,7 @@ const settingsSchema = new mongoose.Schema(
     },
     contactEmail: {
       type: String,
-      default: 'support@athenaeum.lib'
+      default: 'support@readsify.lib'
     },
     contactPhone: {
       type: String,

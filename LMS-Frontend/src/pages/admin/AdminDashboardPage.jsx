@@ -86,7 +86,7 @@ export const AdminDashboardPage = () => {
   return (
     <PageTransition className="space-y-8">
       <PageHeader
-        eyebrow="Readify Core"
+        eyebrow="Readsify Core"
         title="Digital Library Overview"
         subtitle="Live English storytelling holdings, verified reading formats, and reader telemetry synchronized with MongoDB Atlas."
         actions={

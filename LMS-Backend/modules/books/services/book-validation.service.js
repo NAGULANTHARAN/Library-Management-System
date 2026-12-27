@@ -444,7 +444,7 @@ const verifyRemoteUrl = async (url, timeout = 8000) => {
   if (!isApprovedProviderUrl(url)) {
     return { ok: false, status: 400, reason: 'Unapproved provider URL' };
   }
-  const headers = { 'User-Agent': 'AthenaeumLMS/2.0 (OpenAccessDigitalLibrary; contact: admin@library.com)' };
+  const headers = { 'User-Agent': 'ReadsifyLMS/2.0 (OpenAccessDigitalLibrary; contact: admin@library.com)' };
   try {
     const res = await axios.head(url, { timeout, maxRedirects: 5, headers });
     return {

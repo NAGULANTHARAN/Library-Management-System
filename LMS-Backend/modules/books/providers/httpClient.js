@@ -1,6 +1,6 @@
 const axios = require('axios');
 
-const USER_AGENT = 'AthenaeumLMS/2.0 (OpenAccessDigitalLibrary; contact: admin@library.com)';
+const USER_AGENT = 'ReadsifyLMS/2.0 (OpenAccessDigitalLibrary; contact: admin@library.com)';
 
 const memoryCache = new Map();
 const providerLastRequest = new Map();

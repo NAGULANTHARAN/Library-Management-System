@@ -3,7 +3,7 @@ import { useAuth } from '../../context/AuthContext';
 import { useNavigate, Link, useLocation } from 'react-router-dom';
 import { Eye, EyeOff, Lock, Mail, ArrowRight, Library } from 'lucide-react';
 import { PageTransition } from '../../components/common/MotionPrimitives';
-import { ReadifyLogo } from '../../components/common/BrandLogo';
+import { ReadsifyLogo } from '../../components/common/BrandLogo';
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -55,7 +55,9 @@ export const LoginPage = () => {
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#E9B44C_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
 
         <div className="relative z-10">
-          <ReadifyLogo subtitle="Digital Library" darkSurface size="lg" />
+          <Link to="/" className="inline-block" aria-label="Back to Readsify home">
+            <ReadsifyLogo subtitle="Digital Library" darkSurface size="lg" />
+          </Link>
         </div>
 
         <div className="my-auto py-12 relative z-10 max-w-lg">
@@ -63,7 +65,7 @@ export const LoginPage = () => {
             <Library className="w-3.5 h-3.5 text-[#E9B44C]" /> English Storytelling Repository
           </span>
           <h1 className="text-3xl md:text-5xl font-bold font-editorial text-white leading-tight mb-6">
-            Welcome back to Readify.
+            Welcome back to Readsify.
           </h1>
           <p className="text-emerald-100/90 text-sm md:text-base leading-relaxed">
             Discover, read online, borrow, and explore romantic, emotional, philosophical, and classic storytelling volumes in one place.
@@ -71,7 +73,7 @@ export const LoginPage = () => {
         </div>
 
         <div className="relative z-10 text-xs text-emerald-300/80 flex items-center justify-between border-t border-emerald-800/60 pt-4">
-          <span>&copy; {new Date().getFullYear()} Readify Library.</span>
+          <span>&copy; {new Date().getFullYear()} Readsify. All rights reserved.</span>
           <span>Digital Library</span>
         </div>
       </div>

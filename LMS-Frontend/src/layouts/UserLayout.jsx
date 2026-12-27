@@ -18,7 +18,7 @@ import { useAuth } from '../context/AuthContext';
 import { NotificationDropdown } from '../components/layout/NotificationDropdown';
 import { ProfileDropdown } from '../components/layout/ProfileDropdown';
 import { GlobalSearch } from '../components/layout/GlobalSearch';
-import { ReadifyLogo } from '../components/common/BrandLogo';
+import { ReadsifyLogo } from '../components/common/BrandLogo';
 
 const NAV_GROUPS = [
   {
@@ -110,7 +110,7 @@ export const UserLayout = () => {
               to="/user/dashboard"
               className={`flex items-center min-w-0 ${collapsed ? 'mx-auto' : ''}`}
             >
-              <ReadifyLogo collapsed={collapsed} subtitle="Digital Library" />
+              <ReadsifyLogo collapsed={collapsed} subtitle="Digital Library" />
             </NavLink>
 
             <button

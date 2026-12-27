@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useAuth } from '../../context/AuthContext';
 import { useNavigate, Link } from 'react-router-dom';
 import { BookOpen, User, Mail, Lock, ArrowRight, Eye, EyeOff } from 'lucide-react';
-import { ReadifyLogo } from '../../components/common/BrandLogo';
+import { ReadsifyLogo } from '../../components/common/BrandLogo';
 import { PageTransition } from '../../components/common/MotionPrimitives';
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -84,11 +84,13 @@ export const RegisterPage = () => {
     <PageTransition className="min-h-screen flex items-center justify-center p-6 bg-[#F7F8F2]">
       <div className="w-full max-w-md bg-white p-8 md:p-10 rounded-3xl shadow-elevated border border-[#E4EAE6]">
         <div className="mb-6">
-          <ReadifyLogo subtitle="Create Account" />
+          <Link to="/" className="inline-block" aria-label="Back to Readsify home">
+            <ReadsifyLogo subtitle="Create Account" />
+          </Link>
         </div>
 
         <div className="mb-6">
-          <h2 className="text-2xl font-bold text-[#172B24] font-editorial">Join Readify Library</h2>
+          <h2 className="text-2xl font-bold text-[#172B24] font-editorial">Join Readsify</h2>
           <p className="text-xs text-slate-500 mt-1">Create a patron account to read online, bookmark, and borrow books.</p>
         </div>
 

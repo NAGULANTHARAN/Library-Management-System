@@ -56,7 +56,7 @@ export const ReportsPage = () => {
     const url = window.URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `Readify_${reportType}_report_${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `Readsify_${reportType}_report_${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     toast.success('Report CSV exported!');
   };

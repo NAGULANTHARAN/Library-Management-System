@@ -28,7 +28,7 @@ const seedDatabase = async () => {
     if (!settings) {
       await Settings.create({
         key: 'default_settings',
-        libraryName: 'Athenaeum Digital Library',
+        libraryName: 'Readsify Digital Library',
         borrowingPeriodDays: 14,
         maxActiveBooksPerUser: 5,
         overdueFinePerDay: 5,

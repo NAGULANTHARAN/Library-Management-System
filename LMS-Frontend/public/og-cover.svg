@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FFFFFF" />
+  <rect x="36" y="36" width="1128" height="558" rx="36" fill="#F8F7F4" stroke="#E4EAE6" stroke-width="2" />
+  <circle cx="980" cy="180" r="180" fill="#143D30" fill-opacity="0.05" />
+  <circle cx="1040" cy="430" r="140" fill="#E5A93B" fill-opacity="0.10" />
+  <rect x="96" y="110" width="84" height="84" rx="22" fill="#143D30" />
+  <path d="M116 138C116 135.4 118.1 133.3 120.7 133.3H130.8C134.8 133.3 138 136.5 138 140.5V170C135.5 167.8 132.2 166.6 128.6 166.6H119.3C117.5 166.6 116 165.1 116 163.3V138Z" fill="#F7F8F2" />
+  <path d="M160 138C160 135.4 157.9 133.3 155.3 133.3H145.2C141.2 133.3 138 136.5 138 140.5V170C140.5 167.8 143.8 166.6 147.4 166.6H156.7C158.5 166.6 160 165.1 160 163.3V138Z" fill="#E7EBE4" />
+  <path d="M138 140.5V170.5" stroke="#143D30" stroke-width="2.8" stroke-linecap="round" />
+  <path d="M145.8 133.3V153L149.7 149.4L153.6 153V133.3H145.8Z" fill="#E5A93B" />
+  <text x="204" y="168" fill="#143D30" font-family="Georgia, serif" font-size="48" font-weight="700">Readsify</text>
+  <text x="96" y="290" fill="#13261F" font-family="Georgia, serif" font-size="62" font-weight="700">Every story begins</text>
+  <text x="96" y="366" fill="#13261F" font-family="Georgia, serif" font-size="62" font-weight="700">with a page.</text>
+  <text x="96" y="438" fill="#5E6E68" font-family="Arial, sans-serif" font-size="26">Discover English novels, meaningful stories and a beautiful</text>
+  <text x="96" y="476" fill="#5E6E68" font-family="Arial, sans-serif" font-size="26">digital reading experience with Readsify.</text>
+</svg>

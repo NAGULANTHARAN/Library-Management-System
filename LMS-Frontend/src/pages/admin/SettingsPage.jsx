@@ -9,12 +9,12 @@ import toast from 'react-hot-toast';
 export const SettingsPage = () => {
   const { user } = useAuth();
   const [settings, setSettings] = useState({
-    libraryName: 'Readify Digital Library',
+    libraryName: 'Readsify Digital Library',
     borrowingPeriodDays: 14,
     maxActiveBooksPerUser: 5,
     overdueFinePerDay: 5,
     reservationExpiryDays: 3,
-    contactEmail: 'support@readify.lib',
+    contactEmail: 'support@readsify.lib',
     contactPhone: '+1 (800) 555-0199'
   });
   const [loading, setLoading] = useState(true);
@@ -49,7 +49,7 @@ export const SettingsPage = () => {
       <PageHeader
         eyebrow="Configuration"
         title="Library Settings & Admin Security"
-        subtitle="Manage Readify library configuration and administrator password security."
+        subtitle="Manage Readsify library configuration and administrator password security."
       />
 
       <form onSubmit={handleSubmit} className="surface-card p-8 space-y-6">
